@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+chroma_db/
+data/documents/*
+!data/documents/.gitkeep
+.env
+*.egg-info/
+dist/
+build/
